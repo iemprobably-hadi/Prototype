@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of a burger centered on a yellow background">
+  <defs>
+    <linearGradient id="bun" x2="0" y2="1"><stop stop-color="#e8a94e"/><stop offset="1" stop-color="#b96b29"/></linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#f5c400"/>
+  <ellipse cx="200" cy="260" rx="132" ry="12" fill="#0f3b2e" opacity=".18"/>
+  <path d="M108 145a92 70 0 0 1 184 0z" fill="url(#bun)"/>
+  <g fill="#fff3cf"><ellipse cx="157" cy="112" rx="8" ry="4"/><ellipse cx="195" cy="92" rx="8" ry="4"/><ellipse cx="235" cy="108" rx="8" ry="4"/><ellipse cx="263" cy="128" rx="7" ry="4"/><ellipse cx="178" cy="130" rx="7" ry="4"/></g>
+  <path d="M98 148h204v14q-17 17-34 0t-34 0-34 0-34 0-34 0-34 0z" fill="#4d9439"/>
+  <path d="M103 164h194l-18 20-35-9-34 13-36-13-37 10-34-12z" fill="#ffc02d"/>
+  <rect x="103" y="184" width="194" height="31" rx="15" fill="#63351f"/>
+  <path d="M108 218h184v10a24 24 0 0 1-24 24h-136a24 24 0 0 1-24-24z" fill="url(#bun)"/>
+</svg>
